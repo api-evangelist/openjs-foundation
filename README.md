@@ -72,7 +72,7 @@ The OpenJS Foundation is a Linux Foundation project that supports the growth of 
 
 Everything profiled for OpenJS Foundation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openjs-foundation/](https://apis.io/providers/openjs-foundation/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Node.js](https://apis.io/apis/openjs-foundation/nodejs/) — Node.js is a JavaScript runtime built on Chrome's V8 engine that powers server-side applications and tooling across the JavaScript ecosystem.
 - [Fastify](https://apis.io/apis/openjs-foundation/fastify/) — Fastify is a fast, low-overhead web framework for Node.js with a strong plugin architecture and built-in JSON Schema validation.
@@ -80,35 +80,54 @@ Everything profiled for OpenJS Foundation is published on APIs.io rather than in
 - [Electron](https://apis.io/apis/openjs-foundation/electron/) — Electron is a framework for building cross-platform desktop applications with web technologies (Chromium and Node.js).
 - [Appium](https://apis.io/apis/openjs-foundation/appium/) — Appium is an open source automation framework for native, hybrid, and mobile web applications, exposing a WebDriver-compatible HTTP API.
 - [Express](https://apis.io/apis/openjs-foundation/express/) — Express is a fast, unopinionated, minimalist web framework for Node.js used for building HTTP APIs and web applications.
+- [OpenJS Foundation API](https://apis.io/apis/openjs-foundation/openjs-foundation-api/) — OpenJS Foundation API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-20); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetStatusResponse](https://apis.io/schemas/openjs-foundation/openjs-foundation-get-status-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openjs Foundation Context](https://apis.io/jsonld/openjs-foundation/openjs-foundation-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OpenJS Foundation API Rules](https://apis.io/rules/openjs-foundation/openjs-foundation-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openjs Foundation Domain Security](https://apis.io/security/openjs-foundation/openjs-foundation-domain-security/)
-- [Openjs Foundation Vulnerability Disclosure](https://apis.io/security/openjs-foundation/openjs-foundation-vulnerability-disclosure/)
+- [OpenJS Foundation Domain Security](https://apis.io/security/openjs-foundation/openjs-foundation-domain-security/)
+- [OpenJS Foundation Vulnerability Disclosure](https://apis.io/security/openjs-foundation/openjs-foundation-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openjs Foundation Plans Pricing](https://apis.io/plans/openjs-foundation/openjs-foundation-plans-pricing/)
+- [OpenJS Foundation Plans Pricing](https://apis.io/plans/openjs-foundation/openjs-foundation-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openjs Foundation Rate Limits](https://apis.io/rate-limits/openjs-foundation/openjs-foundation-rate-limits/)
+- [OpenJS Foundation Rate Limits](https://apis.io/rate-limits/openjs-foundation/openjs-foundation-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openjs Foundation Finops](https://apis.io/finops/openjs-foundation/openjs-foundation-finops/)
+- [OpenJS Foundation Finops](https://apis.io/finops/openjs-foundation/openjs-foundation-finops/)
 
 ## Where to find this API
 
@@ -116,20 +135,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://openjsf.org/)
 - [Documentation](https://openjsf.org/projects)
+- [Getting started](https://openjsf.org/blog/quick-start-for-new-sovereign-tech-fund-activities-to-strengthen-javascript)
+- [Sign up](https://openjsf.org/blog/register-today-for-openjs-world-and-openjs-foundation-collaborator-summit)
 - [Blog](https://openjsf.org/blog/)
+- [Terms of service](https://terms-of-use.openjsf.org/)
+- [Privacy policy](https://privacy-policy.openjsf.org/)
 
 ## API Evangelist rating
 
-**Kin Score 14.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -154,6 +177,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
